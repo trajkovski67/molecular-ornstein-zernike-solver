@@ -1,0 +1,34 @@
+# Core scientific computing packages
+numpy>=1.24.0
+scipy>=1.10.0
+quaternionic>=1.0
+
+# Quantum chemistry
+tblite>=0.3.0
+
+# NUFFT support for layered cavity benchmark
+finufft>=2.2.0
+
+# FFT acceleration (optional but highly recommended)
+pyfftw>=0.13.0
+
+# Parallel array operations (optional but highly recommended for performance)
+numexpr>=2.8.0
+
+# Grid generation (Lebedev grids for angular integration)
+pylebedev>=1.1.0
+# Becke–Lebedev molecular grids (qc-grid)
+qc-grid
+
+# Progress bars
+tqdm>=4.65.0
+
+# Plotting (optional)
+matplotlib>=3.7.0
+
+# Testing
+pytest>=7.0
+
+# Note: pyfftw provides significant speedup for FFT operations
+# If pyfftw installation fails (requires FFTW library), the code
+# will automatically fall back to numpy.fft with a performance warning
